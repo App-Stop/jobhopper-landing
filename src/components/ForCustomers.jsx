@@ -26,7 +26,7 @@ export default function ForCustomers() {
   )
 
   return (
-    <section ref={scope} id="find-workers" className="scroll-mt-20 overflow-x-clip bg-blue-bg-soft py-16 xl:py-20 2xl:py-0">
+    <section ref={scope} id="find-workers" className="scroll-mt-20 overflow-x-clip bg-blue-bg-soft py-16 xl:pt-20 xl:pb-0 2xl:pt-0">
       <div
         className={`${container} flex flex-col items-center gap-12 xl:min-h-[640px] 2xl:min-h-[800px] xl:flex-row xl:gap-16 2xl:gap-[120px]`}
       >
@@ -35,7 +35,7 @@ export default function ForCustomers() {
           src={forCustomers}
           data-split-art
           alt="A verified worker alongside their in-app JobHopper profile card"
-          className="w-full max-w-[380px] shrink-0 object-contain lg:max-w-[440px] xl:max-w-[440px] 2xl:max-w-[529px]"
+          className="w-full xl:self-end max-w-[380px] shrink-0 object-contain lg:max-w-[440px] xl:max-w-[440px] 2xl:max-w-[529px]"
         />
 
         <div
