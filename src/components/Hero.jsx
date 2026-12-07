@@ -25,7 +25,7 @@ function HeroArt() {
       <div className="hero-fade-worker absolute inset-0">
         <img
           src={workerPerson}
-          alt="A tradesperson reviewing a completed job and their payout in the JobHopper app"
+          alt="A worker reviewing a completed job and their payout in the JobHopper app"
           className="absolute top-0 left-[3px] h-[600px] w-[730px] max-w-none object-cover"
         />
         <div className="absolute top-[45.46px] left-[341.64px] flex h-[463.536px] w-[278.602px] items-center justify-center">
@@ -113,24 +113,24 @@ export default function Hero() {
             </p>
           </div>
 
-          {/* The 2xl max-width keeps the green "Trades & Services" on its own
+          {/* The 2xl max-width keeps the green "Home Services" on its own
               line, the way the Figma board breaks it — the column is wide
-              enough that "Trades" would otherwise pull up to the line above. */}
+              enough that "Home" would otherwise pull up to the line above. */}
           <h1
             data-hero-copy
             className="text-[36px] leading-[1.15] font-extrabold text-navy sm:text-[46px] lg:text-[54px] xl:text-[54px] 2xl:max-w-[720px] 2xl:text-[64px]"
           >
             The Two-Sided Marketplace for{' '}
-            <span className="text-green">Trades &amp; Services</span>
+            <span className="text-green">Home Services</span>
           </h1>
 
           <p
             data-hero-copy
             className="max-w-[750px] text-[17px] leading-[28px] text-muted sm:text-[18px] lg:text-[20px] lg:leading-[32px]"
           >
-            Need an emergency plumber tonight or a painter this weekend?
-            JobHopper connects you with verified local professionals who compete
-            for your job — so you get fair prices, fast.
+            Need lawn care or a painter this weekend? JobHopper connects you
+            with verified local workers who complete odd jobs for you at your
+            budget, fast.
           </p>
 
           <div data-hero-badges className="mt-1">

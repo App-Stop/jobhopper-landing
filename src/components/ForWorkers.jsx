@@ -6,8 +6,8 @@ import forWorkers from '../assets/for-workers.png'
 import { useDownloadModal } from './downloadModalContext'
 
 const benefits = [
-  'Set your own hourly rate or bid on preset flat budgets',
-  'Withdraw earnings directly to your bank next-day',
+  'Keep 100% of the posted job price',
+  'Withdraw earnings directly to your bank',
   'Build a verified reputation with reviews that follow you',
 ]
 
@@ -46,14 +46,14 @@ export default function ForWorkers() {
 
           <div className="flex flex-col gap-4">
             <h2 className="text-[28px] font-extrabold text-navy sm:text-[34px] lg:text-[40px]">
-              Pick Your Jobs. Set Your Rate.
+              Pick Your Jobs.
               <br />
               Keep Your Earnings.
             </h2>
             <p className="text-[16px] leading-[26px] text-muted sm:text-[18px]">
-              Browse local jobs with upfront budgets, bid your price, and get
-              paid directly — no percentage cuts, just a flat booking fee. Your
-              earnings go straight to your wallet.
+              Browse local jobs with upfront budgets, negotiate your price, and
+              get paid directly — no percentage cuts. Your earnings go straight
+              to your wallet.
             </p>
           </div>
 

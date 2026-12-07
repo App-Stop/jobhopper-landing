@@ -70,7 +70,7 @@ export function JobCompletedCard(props) {
         </div>
       </div>
       <div className={detailBox}>
-        <Row label="Job" value="Kitchen Sink Leaking" />
+        <Row label="Job" value="Snow Removal" />
         <Row label="Earning" value="$120" valueClass="font-bold text-green" />
         <Row label="Customer" value="Martin Alex" />
       </div>
@@ -105,7 +105,7 @@ export function TechnicianFoundCard(props) {
         </div>
       </div>
       <div className={detailBox}>
-        <Row label="Job" value="Kitchen Sink Leaking" />
+        <Row label="Job" value="Snow Removal" />
         <Row label="Offered" value="$120" valueClass="text-[10px] font-bold text-green" />
       </div>
       <div className="flex w-full justify-center rounded-[30px] bg-green py-[6px] text-[8px] font-bold text-white">

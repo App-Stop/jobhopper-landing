@@ -8,7 +8,7 @@ import { useDownloadModal } from './downloadModalContext'
 const features = [
   'Review trust scores and job completion rates before hiring',
   'Instantly compare bid prices with detailed breakdown',
-  'See background checks and certifications on every profile',
+  'See the verification badge on every profile',
 ]
 
 export default function ForCustomers() {
@@ -34,7 +34,7 @@ export default function ForCustomers() {
         <img
           src={forCustomers}
           data-split-art
-          alt="A verified professional alongside their in-app JobHopper profile card"
+          alt="A verified worker alongside their in-app JobHopper profile card"
           className="w-full max-w-[380px] shrink-0 object-contain lg:max-w-[440px] xl:max-w-[440px] 2xl:max-w-[529px]"
         />
 
@@ -46,13 +46,13 @@ export default function ForCustomers() {
 
           <div className="flex flex-col gap-4">
             <h2 className="text-[28px] font-extrabold text-navy sm:text-[34px] lg:text-[40px]">
-              Every Professional, Background-Checked Before You See Them
+              Every Worker, ID-Verified Before You See Them
             </h2>
             <p className="text-[16px] leading-[26px] text-muted sm:text-[18px]">
-              Every professional on JobHopper passes identity verification,
-              background screening, and credential checks before they can bid.
-              You see their completion rate, customer reviews, and
-              certifications upfront — then they compete on price.
+              Every worker on JobHopper passes identity verification and
+              credential checks before they can bid. You see their completion
+              rate, customer reviews, and certifications upfront — then they
+              compete on price.
             </p>
           </div>
 
@@ -72,7 +72,7 @@ export default function ForCustomers() {
 
           <div className="flex flex-wrap items-center gap-6 lg:gap-10">
             <Button variant="navy" arrow onClick={openModal}>
-              Find a Professional
+              Find a Worker
             </Button>
             <AvailableOn />
           </div>

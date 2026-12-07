@@ -1,6 +1,5 @@
 import { useRef } from 'react'
 import escrowIcon from '../assets/icon-escrow.png'
-import backgroundCheckIcon from '../assets/icon-background-check.png'
 import conflictIcon from '../assets/icon-conflict-resolution.png'
 import { revealStack, useGsapReveal } from '../lib/gsap'
 import { container, Eyebrow } from './ui'
@@ -10,11 +9,6 @@ const pillars = [
     icon: escrowIcon,
     title: 'Escrow Protection',
     body: 'Client funds are locked securely in escrow before work begins, and only release when you confirm completion.',
-  },
-  {
-    icon: backgroundCheckIcon,
-    title: 'Direct Background Check',
-    body: 'Comprehensive national criminal and identity checks are performed, ensuring that all users are trustworthy.',
   },
   {
     icon: conflictIcon,
@@ -47,13 +41,15 @@ export default function Trust() {
             Trust Built Into Every Transaction
           </h2>
           <p className="text-center text-[16px] text-muted sm:text-[18px]">
-            Every professional passes background screening, identity
-            verification, and credential checks before they can accept a single
+            Every worker is identity verified before they can accept a single
             job.
+            <br />
+            Every transaction is safely processed through the platform, no cash
+            needed.
           </p>
         </div>
 
-        <div className="grid w-full grid-cols-1 gap-5 md:grid-cols-3">
+        <div className="grid w-full max-w-[1000px] grid-cols-1 gap-5 md:grid-cols-2">
           {pillars.map(({ icon, title, body }) => (
             <div
               key={title}

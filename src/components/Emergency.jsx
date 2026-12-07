@@ -7,8 +7,7 @@ import { useDownloadModal } from './downloadModalContext'
 
 const features = [
   'Review trust scores and job completion rates before hiring',
-  'Instantly compare bid prices with detailed breakdown',
-  'See background checks and certifications on every profile',
+  'See verification badge and certifications on every profile',
 ]
 
 export default function Emergency() {
@@ -39,12 +38,12 @@ export default function Emergency() {
 
           <div className="flex flex-col gap-4">
             <h2 className="text-[28px] font-extrabold text-white sm:text-[34px] lg:text-[40px]">
-              Broken Pipe at Midnight?
+              Snowed in? Flat tire? Need junk hauled?
               <br />
               Help Is Close.
             </h2>
             <p className="text-[16px] leading-[26px] text-blue-bg-soft sm:text-[18px]">
-              Mark your job as urgent and nearby professionals are notified
+              Mark your job as urgent and nearby workers are notified
               instantly. Within minutes, track your technician on the map as
               they head to you.
             </p>

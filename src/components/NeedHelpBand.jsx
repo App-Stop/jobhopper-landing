@@ -6,7 +6,7 @@ const options = [
   {
     Icon: Wrench,
     label: 'I need a service',
-    hint: 'Find plumber, electrician, painter',
+    hint: 'Find a worker for any job fast',
     className: 'bg-green',
   },
   {

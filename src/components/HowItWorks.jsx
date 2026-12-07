@@ -17,19 +17,19 @@ const steps = [
   {
     n: 1,
     title: 'Browse & Post',
-    body: 'Select from categories like plumbing, electrical, and painting. Describe your problem and set your target budget.',
+    body: 'Select from categories like snow removal, junk removal, tech support, etc. Describe your problem and set your target budget.',
     shots: [app1, app2, app3],
   },
   {
     n: 2,
     title: 'Get Matched Instantly',
-    body: 'Verified professionals nearby see your job and send bids. Compare their ratings, past work, and prices before you choose.',
+    body: 'Verified workers nearby accept your job at your budget. Compare their ratings and past work before you confirm your worker.',
     shots: [app4, app5, app6],
   },
   {
     n: 3,
     title: 'Secure Payment & Done',
-    body: 'Hire your professional with one click. Pay securely through the app and get the job completed.',
+    body: 'Hire your worker with one click. Pay securely through the app and get the job completed.',
     shots: [app7, app8, app9],
   },
 ]
@@ -136,8 +136,8 @@ export default function HowItWorks() {
             Simple. Transparent. Verified.
           </h2>
           <p className="max-w-[760px] text-center text-[16px] text-muted sm:text-[18px]">
-            Post a job, compare verified professionals, and pay securely — all
-            in one place.
+            Post a job, compare verified workers, and pay securely — all in
+            one place.
           </p>
         </div>
 

@@ -3,7 +3,7 @@ import logo from '../assets/logo.png'
 const columns = [
   {
     title: 'For Customers',
-    links: ['Find Plumbers', 'Find Electricians', 'Verified Reviews'],
+    links: ['Post a Job', 'Find Workers', 'Verified Reviews'],
   },
   {
     title: 'For Workers',
@@ -30,7 +30,7 @@ export default function Footer() {
               className="h-[40px] w-[224px] object-contain"
             />
             <p className="text-[15px] leading-[24px] text-muted">
-              The marketplace connecting verified tradespeople with customers
+              The marketplace connecting verified local workers with customers
               who need them. Every payment protected by escrow.
             </p>
           </div>
