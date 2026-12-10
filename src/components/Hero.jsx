@@ -32,7 +32,7 @@ function HeroArt() {
           <img
             src={workerPhone}
             alt=""
-            className="h-[433.795px] w-[202.776px] max-w-none rotate-[10.52deg] rounded-[27px] object-cover"
+            className="h-[431.1px] w-[200.2px] max-w-none rotate-[10.52deg] rounded-[23px] object-cover"
           />
         </div>
         <JobCompletedCard style={{ left: 60, top: 303.1 }} />

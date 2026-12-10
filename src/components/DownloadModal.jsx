@@ -2,7 +2,7 @@ import { X } from 'lucide-react'
 import { useCallback, useEffect, useState } from 'react'
 import { DownloadModalContext } from './downloadModalContext'
 import { StoreBadges } from './ui'
-import getStarted from '../assets/get-started.png'
+import modalPhones from '../assets/get-started-modal.png'
 import qrCode from '../assets/qr-code.png'
 
 export function DownloadModalProvider({ children }) {
@@ -85,8 +85,9 @@ function DownloadModal({ onClose }) {
           </div>
 
           <div className="flex flex-col-reverse items-center justify-between gap-10 sm:flex-row">
+            {/* Figma node 33:904 — the modal's own pair of device mockups */}
             <img
-              src={getStarted}
+              src={modalPhones}
               alt="The JobHopper app shown on two phones"
               className="w-full max-w-[300px] shrink-0 object-contain sm:max-w-[381px]"
             />

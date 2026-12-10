@@ -47,12 +47,12 @@ export default function GetStarted() {
           </div>
         </div>
 
-        {/* Figma node 1:814 — both tilted device mockups as one frame */}
+        {/* Figma node 33:810 — both tilted device mockups as one frame */}
         <img
           src={getStarted}
           data-split-art
           alt="The JobHopper app shown on two phones"
-          className="w-full max-w-[300px] shrink-0 object-contain sm:max-w-[360px] lg:max-w-[380px] 2xl:max-w-[437px]"
+          className="w-full max-w-[300px] shrink-0 object-contain sm:max-w-[360px] lg:max-w-[380px] 2xl:max-w-[441px]"
         />
       </div>
     </section>

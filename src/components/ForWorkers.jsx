@@ -30,7 +30,7 @@ export default function ForWorkers() {
       <div
         className={`${container} flex flex-col items-center gap-12 xl:min-h-[640px] 2xl:min-h-[800px] xl:flex-row xl:gap-16 2xl:gap-[120px]`}
       >
-        {/* Figma node 1:365 — both worker app screens as one frame */}
+        {/* Figma node 33:361 — both worker app screens as one frame */}
         <img
           src={forWorkers}
           data-split-art
